@@ -1,0 +1,36 @@
+# Android Gradle / Kotlin Studio Git Ignore
+.gradle/
+build/
+app/build/
+
+# Kotlin / IntelliJ IDEA / Android Studio
+.idea/
+.kotlin/
+*.iml
+.navigation/
+*.versions.toml.bin
+
+# Local configurations (contains local paths, SDK, key locations)
+local.properties
+
+# Log files & diagnostics
+*.log
+build_error.txt
+compile_error.txt
+
+# JSON Local Dumps / Cache Dumps
+*_response.json
+home_response.json
+search_response.json
+
+# Signing files / Secrets / Keystores
+*.jks
+*.keystore
+*.pkcs12
+*.p12
+*.pem
+google-services.json
+
+# OS specific files
+.DS_Store
+Thumbs.db

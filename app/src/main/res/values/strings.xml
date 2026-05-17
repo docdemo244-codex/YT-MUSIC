@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YT Music</string>
+    <string name="search_hint">Canciones, álbumes, artistas</string>
+    <string name="home">Inicio</string>
+    <string name="explore">Explorar</string>
+    <string name="library">Biblioteca</string>
+    <string name="search">Buscar</string>
+    <string name="now_playing">Reproduciendo ahora</string>
+    <string name="download">Descargar</string>
+    <string name="add_to_library">Agregar a biblioteca</string>
+    <string name="play_next">Reproducir a continuación</string>
+    <string name="add_to_queue">Agregar a la cola</string>
+    <string name="share">Compartir</string>
+    <string name="artist">Artista</string>
+    <string name="album">Álbum</string>
+    <string name="playlist">Lista de reproducción</string>
+    <string name="song">Canción</string>
+    <string name="sign_in">Iniciar sesión</string>
+    <string name="sign_out">Cerrar sesión</string>
+    <string name="profile">Perfil</string>
+    <string name="settings">Configuración</string>
+    <string name="downloads">Descargas</string>
+    <string name="liked_songs">Me gusta</string>
+    <string name="history">Historial</string>
+    <string name="shuffle">Aleatorio</string>
+    <string name="repeat">Repetir</string>
+    <string name="lyrics">Letra</string>
+    <string name="related">Relacionado</string>
+    <string name="queue">Cola</string>
+    <string name="error_loading">Error al cargar</string>
+    <string name="retry">Reintentar</string>
+    <string name="no_results">Sin resultados</string>
+    <string name="offline">Sin conexión</string>
+    <string name="downloading">Descargando…</string>
+    <string name="downloaded">Descargado</string>
+    <string name="channel_name">Reproducción de música</string>
+    <string name="channel_description">Reproductor de música en segundo plano</string>
+</resources>
